@@ -3,7 +3,7 @@
 Welcome to Andesite Studios! A newly formed development group focused on creating high-quality software for Minecraft.
 
 We’re just getting started, and our repositories will begin appearing here soon.  
-Follow along as we build apis, plugins, and more designed to enhance the Minecraft experience.
+Follow along as we build apis, plugins and more designed to enhance the Minecraft experience.
 
 ---
 
